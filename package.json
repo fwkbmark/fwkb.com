@@ -1,0 +1,9 @@
+{
+  "name": "ec2-hello-world",
+  "version": "1.0.0",
+  "description": "Simple Hello World app for Amazon EC2",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
